@@ -1,0 +1,7 @@
+{
+    "EMAIL_HOST": "imappro.zoho.com",
+    "SMTP_HOST": "smtppro.zoho.com",
+    "EMAIL_USER": "",
+    "EMAIL_PASS": "",
+    "CHATBOT_API_URL": ""
+}
